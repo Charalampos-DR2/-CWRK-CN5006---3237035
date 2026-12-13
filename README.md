@@ -10,7 +10,7 @@ report/Documentarion_PART_A.docx - η έκθεση του Α Μέρους (μα�
 
 1. Ανοίξτε το XAMPP και ενεργοποιήστε (μέσω των Actions) τα Modules Apache και MySQL.
 2. Αντιγράψτε τον φάκελο code/ στο htdocs/library/ (δημιουργήστε τον φάκελο /library μέσα στο htdocs).
-3. Στο PhpMyAdmin κάντε Import το database/municipal_library.sql (δημιουργεί τη βάση municipal_library).
+3. Στο PhpMyAdmin (http://localhost/phpmyadmin/) κάντε Import το database/municipal_library.sql (δημιουργεί τη βάση municipal_library).
 4. (Αν χρειάζεται, αλλάξτε τα στοιχεία σύνδεσης στο code/includes/config.php).
 5. Ανοίξτε http://localhost/library/code/.
 
